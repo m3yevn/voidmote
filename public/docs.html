@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Voidmote — Docs</title>
+    <meta name="description" content="Voidmote is a dark spiritual collector — guide your light through the abyss, gather luminous motes, dodge void holes. Mini-game by Kevin Moe Myint Myat." />
+    <link rel="canonical" href="https://voidmote.vercel.app/docs" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/" class="logo"><span>🌑</span><span class="logo-text">Void<strong>mote</strong></span></a>
+        <nav class="nav"><a href="/">Home</a><a href="/play/">Play</a><a href="https://github.com/m3yevn/voidmote">GitHub</a></nav>
+      </div>
+    </header>
+    <main class="docs-main">
+      <div class="container">
+        <h1>Documentation</h1>
+        <p>Dark void mote collector · m3yevn mini-game constellation</p>
+        <h2>Controls</h2>
+        <p><code>Move · touch or mouse</code></p>
+        <h2>API</h2>
+        <ul>
+          <li><code>GET /api/health</code> — status + storage mode</li>
+          <li><code>GET /api/scores</code> — top 20 leaderboard</li>
+          <li><code>POST /api/scores</code> — <code>{ "name": "...", "score": 123 }</code></li>
+        </ul>
+        <h2>Stack</h2>
+        <ul>
+          <li>Canvas 2D + Vite · Express API · Vercel KV (optional)</li>
+          <li>Deploy: <code>vercel --prod</code></li>
+        </ul>
+        <h2>Local dev</h2>
+        <pre><code>npm install
+npm run dev    # game at localhost:5173/play/
+npm run build  # → public/play/</code></pre>
+      </div>
+    </main>
+  </body>
+</html>

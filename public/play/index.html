@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <title>Voidmote — Play</title>
+    <meta name="description" content="Voidmote is a dark spiritual collector — guide your light through the abyss, gather luminous motes, dodge void holes. Mini-game by Kevin Moe Myint Myat." />
+    <meta name="theme-color" content="#030712" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #030712; }
+      #game { display: block; width: 100vw; height: 100vh; touch-action: none; }
+      #hud {
+        position: fixed; top: 12px; left: 12px; right: 12px;
+        display: flex; justify-content: space-between; pointer-events: none;
+        font: 600 14px/1.4 system-ui, sans-serif; color: #fff;
+        text-shadow: 0 1px 4px rgba(0,0,0,.6);
+      }
+      #overlay {
+        position: fixed; inset: 0; display: grid; place-items: center;
+        background: rgba(0,0,0,.72); color: #fff; text-align: center; padding: 24px;
+        font-family: system-ui, sans-serif;
+      }
+      #overlay.hidden { display: none; }
+      #overlay h1 { font-size: clamp(1.5rem, 4vw, 2.4rem); margin-bottom: 8px; }
+      #overlay p { opacity: .85; margin-bottom: 16px; max-width: 420px; }
+      #overlay button {
+        pointer-events: auto; border: 0; border-radius: 10px; padding: 12px 24px;
+        font-weight: 700; cursor: pointer; background: #a78bfa; color: #111;
+      }
+      #overlay input {
+        pointer-events: auto; margin-top: 12px; padding: 10px 14px; border-radius: 8px;
+        border: 1px solid #444; background: #111; color: #fff; width: min(280px, 90vw);
+      }
+      #lb { margin-top: 16px; font-size: 13px; opacity: .9; text-align: left; max-width: 280px; }
+    </style>
+    <script type="module" crossorigin src="/play/assets/index-W151clMz.js"></script>
+  </head>
+  <body>
+    <div id="hud"><span id="score">0</span><span id="hint">Move · touch or mouse</span></div>
+    <canvas id="game"></canvas>
+    <div id="overlay">
+      <div>
+        <h1>🌑 Voidmote</h1>
+        <p>Drift the abyss. Gather light. Avoid the void.</p>
+        <button id="start">Play</button>
+        <div id="lb"></div>
+      </div>
+    </div>
+  </body>
+</html>
